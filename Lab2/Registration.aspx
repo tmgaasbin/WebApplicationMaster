@@ -1,8 +1,6 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="utf-8">
-    <title>Lab 2 - CSS Registration Form</title>
+<%@ Page Title="Lab 2 - CSS Registration Form" Language="C#" MasterPageFile="~/Lab5/lab5.Master" AutoEventWireup="true" %>
+<asp:Content ID="TitleContent1" ContentPlaceHolderID="TitleContent" runat="server">Lab 2 - CSS Registration Form</asp:Content>
+<asp:Content ID="HeadContent1" ContentPlaceHolderID="HeadContent" runat="server">
     <link rel="stylesheet" href="Registration.css">
     <style>
         h1 {
@@ -17,11 +15,11 @@
             padding: 24px;
         }
     </style>
-</head>
-<body>
+</asp:Content>
+<asp:Content ID="MainContent1" ContentPlaceHolderID="MainContent" runat="server">
     <main class="form-card">
         <h1>Registration Form</h1>
-        <form>
+        <div>
             <label for="fullName">Full name:</label>
             <input type="text" id="fullName" name="fullName" required>
 
@@ -37,7 +35,6 @@
 
             <label class="choice"><input type="checkbox" name="newsletter"> Subscribe to updates</label>
             <button type="submit" style="background-color: #2563a6;">Register</button>
-        </form>
+        </div>
     </main>
-</body>
-</html>
+</asp:Content>

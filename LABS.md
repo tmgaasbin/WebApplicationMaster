@@ -1,22 +1,22 @@
 # Web Application Labs
 
-Open `Labs.html` to use the lab pages. Lab 3 is not included because its assignment instructions were not provided.
+Open `Labs.aspx` or use the Labs menu in the shared master page to open the lab pages. Lab 3 is not included because its assignment instructions were not provided.
 
 ## Lab 1 - HTML5 Registration Form
 
-`Lab1/Registration.html` uses labels, text and email inputs, a password input, number and date inputs, radio buttons, a checkbox, a dropdown, a text area, and submit/reset buttons. Browser validation checks required fields and basic input formats. This is a form-elements exercise; it does not save to the database.
+`Lab1/Registration.aspx` uses the shared Lab 5 master page and contains labels, text and email inputs, a password input, number and date inputs, radio buttons, a checkbox, a dropdown, a text area, and submit/reset buttons. Browser validation checks required fields and basic input formats. It does not save to the database.
 
 ## Lab 2 - CSS
 
-`Lab2/Registration.html` demonstrates inline styles on the Register button, internal styles in the page head, and external styles from `Lab2/Registration.css`.
+`Lab2/Registration.aspx` uses the shared Lab 5 master page and demonstrates inline styles on the Register button, internal styles in the page head, and external styles from `Lab2/Registration.css`.
 
 ## Lab 4 - Server Control Form Validation
 
-`Lab4/Validation.aspx` uses ASP.NET RequiredFieldValidator, CompareValidator, RangeValidator, RegularExpressionValidator, CustomValidator, and ValidationSummary controls.
+`Lab4/Validation.aspx` uses the shared Lab 5 master page and ASP.NET RequiredFieldValidator, CompareValidator, RangeValidator, RegularExpressionValidator, CustomValidator, and ValidationSummary controls.
 
 ## Lab 5 - Master Page
 
-The existing `Lab5/lab5.Master` provides the shared header, menu, content area, and footer. The Home, About, and Course pages use this master page.
+The existing `Lab5/lab5.Master` provides the shared header, menu, content area, and footer. All implemented ASP.NET lab pages use this master page, and the Labs menu links to each available lab.
 
 ## Lab 6 - Form Authentication
 

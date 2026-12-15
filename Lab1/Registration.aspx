@@ -1,12 +1,9 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="utf-8">
-    <title>Lab 1 - Registration Form</title>
-</head>
-<body>
+<%@ Page Title="Lab 1 - Registration Form" Language="C#" MasterPageFile="~/Lab5/lab5.Master" AutoEventWireup="true" %>
+<asp:Content ID="TitleContent1" ContentPlaceHolderID="TitleContent" runat="server">Lab 1 - Registration Form</asp:Content>
+<asp:Content ID="HeadContent1" ContentPlaceHolderID="HeadContent" runat="server"></asp:Content>
+<asp:Content ID="MainContent1" ContentPlaceHolderID="MainContent" runat="server">
     <h1>Registration Form</h1>
-    <form>
+    <div>
         <p><label for="fullName">Full name:</label><br><input type="text" id="fullName" name="fullName" required></p>
         <p><label for="email">Email:</label><br><input type="email" id="email" name="email" required></p>
         <p><label for="password">Password:</label><br><input type="password" id="password" name="password" required></p>
@@ -29,6 +26,5 @@
         <p><label for="address">Address:</label><br><textarea id="address" name="address" rows="4"></textarea></p>
         <button type="submit">Register</button>
         <button type="reset">Clear</button>
-    </form>
-</body>
-</html>
+    </div>
+</asp:Content>

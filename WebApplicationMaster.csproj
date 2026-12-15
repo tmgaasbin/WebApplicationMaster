@@ -122,10 +122,10 @@
     <Content Include="Database\AddCustomersEmail.sql" />
     <Content Include="Database\SetupLabs.sql" />
     <Content Include="Default.aspx" />
-    <Content Include="Labs.html" />
+    <Content Include="Lab1\Registration.aspx" />
+    <Content Include="Lab2\Registration.aspx" />
+    <Content Include="Labs.aspx" />
     <Content Include="LABS.md" />
-    <Content Include="Lab1\Registration.html" />
-    <Content Include="Lab2\Registration.html" />
     <Content Include="Lab2\Registration.css" />
     <Content Include="Lab4\Validation.aspx" />
     <Content Include="Lab6\Members.aspx" />

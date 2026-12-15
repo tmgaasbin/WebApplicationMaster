@@ -106,9 +106,16 @@
                             Text="Sign Up"
                             NavigateUrl="~/Lab5/SignUP.aspx" />
 
-                        <asp:MenuItem
-                            Text="Labs"
-                            NavigateUrl="~/Labs.html" />
+                        <asp:MenuItem Text="Labs" NavigateUrl="~/Labs.aspx">
+                            <asp:MenuItem Text="Lab 1 - HTML Form" NavigateUrl="~/Lab1/Registration.aspx" />
+                            <asp:MenuItem Text="Lab 2 - CSS Form" NavigateUrl="~/Lab2/Registration.aspx" />
+                            <asp:MenuItem Text="Lab 4 - Validation" NavigateUrl="~/Lab4/Validation.aspx" />
+                            <asp:MenuItem Text="Lab 5 - Master Page" NavigateUrl="~/Lab5/Home.aspx" />
+                            <asp:MenuItem Text="Lab 6 - Login" NavigateUrl="~/Lab5/LoginPage.aspx" />
+                            <asp:MenuItem Text="Lab 7 - Registration" NavigateUrl="~/Lab7/Register.aspx" />
+                            <asp:MenuItem Text="Lab 8 - Update and Delete" NavigateUrl="~/Lab8/Update_Delete.aspx" />
+                            <asp:MenuItem Text="Lab 9 - GridView and DetailsView" NavigateUrl="~/Lab9/ViewDetails.aspx" />
+                        </asp:MenuItem>
                     </Items>
 
                     <StaticMenuItemStyle
