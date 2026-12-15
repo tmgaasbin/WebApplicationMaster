@@ -27,7 +27,7 @@ namespace WebApplicationMaster.Lab5
         private void BindUsers()
         {
             string connectionString = ConfigurationManager.ConnectionStrings["WebAppA25DB"].ConnectionString;
-            const string query = "SELECT Username, [Type] FROM dbo.Customers ORDER BY Username";
+            const string query = "SELECT Username, [Type] FROM dbo.Users ORDER BY Username";
 
             using (SqlConnection connection = new SqlConnection(connectionString))
             using (SqlCommand command = new SqlCommand(query, connection))

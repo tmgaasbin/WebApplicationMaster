@@ -40,7 +40,7 @@ namespace WebApplicationMaster.Lab5
             }
 
             string connectionString = ConfigurationManager.ConnectionStrings["WebAppA25DB"].ConnectionString;
-            string query = "INSERT INTO dbo.Customers (Username, Email, [Password], [Type]) VALUES (@Username, @Email, @Password, @Type)";
+            string query = "INSERT INTO dbo.Users (Username, Email, [Password], [Type]) VALUES (@Username, @Email, @Password, @Type)";
 
             using (SqlConnection connection = new SqlConnection(connectionString))
             using (SqlCommand command = new SqlCommand(query, connection))

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Lab 1 - Registration Form</title>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <form>
+        <p><label for="fullName">Full name:</label><br><input type="text" id="fullName" name="fullName" required></p>
+        <p><label for="email">Email:</label><br><input type="email" id="email" name="email" required></p>
+        <p><label for="password">Password:</label><br><input type="password" id="password" name="password" required></p>
+        <p><label for="age">Age:</label><br><input type="number" id="age" name="age" min="1" max="120"></p>
+        <p><label for="birthDate">Date of birth:</label><br><input type="date" id="birthDate" name="birthDate"></p>
+        <p>Gender:<br>
+            <label><input type="radio" name="gender" value="female"> Female</label>
+            <label><input type="radio" name="gender" value="male"> Male</label>
+            <label><input type="radio" name="gender" value="other"> Other</label>
+        </p>
+        <p><label><input type="checkbox" name="newsletter"> Subscribe to updates</label></p>
+        <p><label for="course">Course:</label><br>
+            <select id="course" name="course">
+                <option value="">Choose a course</option>
+                <option>Web Development</option>
+                <option>Database Management</option>
+                <option>Software Development</option>
+            </select>
+        </p>
+        <p><label for="address">Address:</label><br><textarea id="address" name="address" rows="4"></textarea></p>
+        <button type="submit">Register</button>
+        <button type="reset">Clear</button>
+    </form>
+</body>
+</html>

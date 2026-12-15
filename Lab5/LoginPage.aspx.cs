@@ -22,7 +22,7 @@ namespace WebApplicationMaster.Lab5
 
             string connectionString = ConfigurationManager.ConnectionStrings["WebAppA25DB"].ConnectionString;
 
-            const string query = "SELECT Type FROM dbo.Customers WHERE Username = @Username AND Password = @Password";
+            const string query = "SELECT [Type] FROM dbo.Users WHERE Username = @Username AND [Password] = @Password";
 
             using (SqlConnection connection = new SqlConnection(connectionString))
             using (SqlCommand command = new SqlCommand(query, connection))
@@ -45,8 +45,9 @@ namespace WebApplicationMaster.Lab5
                         return;
                     }
 
-                    LabelMessage.ForeColor = System.Drawing.Color.Green;
-                    LabelMessage.Text = "Login successful. Welcome, " + username + "!";
+                    Response.Redirect("~/Lab6/Members.aspx", false);
+                    Context.ApplicationInstance.CompleteRequest();
+                    return;
                 }
                 else
                 {

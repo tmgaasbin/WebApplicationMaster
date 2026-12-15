@@ -105,6 +105,10 @@
                         <asp:MenuItem
                             Text="Sign Up"
                             NavigateUrl="~/Lab5/SignUP.aspx" />
+
+                        <asp:MenuItem
+                            Text="Labs"
+                            NavigateUrl="~/Labs.html" />
                     </Items>
 
                     <StaticMenuItemStyle
